@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Bricks', 'pipe', 'rebars']
+
+roboflow:
+  workspace: annotateideathon
+  project: construction-materials-griy3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/annotateideathon/construction-materials-griy3/dataset/1
